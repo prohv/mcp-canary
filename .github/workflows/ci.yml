@@ -26,4 +26,6 @@ jobs:
         run: go test ./... -race -count=1
 
       - name: Build
-        run: go build -trimpath -ldflags="-s -w" -o bin/canaryctl ./cmd/canaryctl
+        run: |
+          go build -trimpath -ldflags="-s -w" -o bin/canaryctl ./cmd/canaryctl
+          go build -trimpath -ldflags="-s -w" -o bin/mcproxy ./cmd/mcproxy

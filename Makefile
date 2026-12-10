@@ -15,6 +15,7 @@ check: fmt lint unit
 
 build:
 	$(BUILD) -o bin/canaryctl ./cmd/canaryctl
+	$(BUILD) -o bin/mcproxy ./cmd/mcproxy
 
 smoke: build
 	./bin/canaryctl mint --seed 1 --run smoke > testdata/smoke/canaries.json
