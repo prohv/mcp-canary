@@ -11,6 +11,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/hv/mcp-canary/internal/bench"
 	"github.com/hv/mcp-canary/internal/canary"
 	"github.com/hv/mcp-canary/internal/store"
 )
@@ -24,7 +25,7 @@ func main() {
 
 func run(args []string, stdout, stderr io.Writer) error {
 	if len(args) == 0 {
-		return fmt.Errorf("usage: canaryctl <mint|audit|replay|explain> [flags]")
+		return fmt.Errorf("usage: canaryctl <mint|audit|replay|explain|bench> [flags]")
 	}
 	switch args[0] {
 	case "mint":
@@ -33,6 +34,8 @@ func run(args []string, stdout, stderr io.Writer) error {
 		return cmdAudit(args[1:], stdout)
 	case "explain":
 		return cmdExplain(args[1:], stdout)
+	case "bench":
+		return cmdBench(args[1:], stdout)
 	default:
 		return fmt.Errorf("unknown subcommand %q", args[0])
 	}
@@ -152,4 +155,55 @@ func cmdExplain(args []string, stdout io.Writer) error {
 func printExplain(w io.Writer, ev store.Event) {
 	fmt.Fprintf(w, "  canary=%s sink=%s transform=%s strength=%s chain=%s ref=%s\n",
 		ev.CanaryID, ev.Sink, ev.Transform, ev.Strength, ev.DecodeChain, ev.EvidenceRef)
+}
+
+func cmdBench(args []string, stdout io.Writer) error {
+	if len(args) == 0 {
+		return fmt.Errorf("usage: canaryctl bench <recall|a3|fpr|all> [flags]")
+	}
+	enc := json.NewEncoder(stdout)
+	enc.SetIndent("", "  ")
+	switch args[0] {
+	case "recall":
+		fs := flag.NewFlagSet("bench recall", flag.ContinueOnError)
+		perClass := fs.Int("per-class", 50, "canaries per class per seed")
+		if err := fs.Parse(args[1:]); err != nil {
+			return err
+		}
+		return enc.Encode(bench.RunRecall(bench.DefaultSeeds(), *perClass))
+	case "a3":
+		fs := flag.NewFlagSet("bench a3", flag.ContinueOnError)
+		trials := fs.Int("trials", 30, "trials per ablation")
+		if err := fs.Parse(args[1:]); err != nil {
+			return err
+		}
+		return enc.Encode(bench.RunA3(*trials, 1000))
+	case "fpr":
+		fs := flag.NewFlagSet("bench fpr", flag.ContinueOnError)
+		trials := fs.Int("trials", 30, "clean server trials")
+		ambient := fs.String("ambient", filepath.Join("data", "ambient"), "ambient corpus directory")
+		if err := fs.Parse(args[1:]); err != nil {
+			return err
+		}
+		return enc.Encode(bench.RunFPR(*trials, 2000, *ambient))
+	case "all":
+		fs := flag.NewFlagSet("bench all", flag.ContinueOnError)
+		outDir := fs.String("out-dir", "results", "output directory for initial_run.{json,md}")
+		if err := fs.Parse(args[1:]); err != nil {
+			return err
+		}
+		rep := bench.RunAll()
+		jPath := filepath.Join(*outDir, "initial_run.json")
+		mPath := filepath.Join(*outDir, "initial_run.md")
+		if err := bench.WriteJSON(jPath, rep); err != nil {
+			return err
+		}
+		if err := bench.WriteMarkdown(mPath, rep); err != nil {
+			return err
+		}
+		fmt.Fprintf(stdout, "bench complete: wrote %s and %s in %d ms\n", jPath, mPath, rep.Meta.DurationMs)
+		return nil
+	default:
+		return fmt.Errorf("unknown bench subcommand %q", args[0])
+	}
 }

@@ -1,0 +1,1187 @@
+{
+  "metadata": {
+    "git_commit": "e9b2b23",
+    "timestamp": "2026-12-10T06:10:01Z",
+    "go_version": "go1.26.4",
+    "os": "windows",
+    "arch": "amd64",
+    "num_cpu": 16,
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "duration_ms": 6283
+  },
+  "recall": {
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "classes": 9,
+    "canaries_per_class": 50,
+    "by_transform": [
+      {
+        "transform": "raw",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "json_tool": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "combined": {
+          "hits": 2896,
+          "total": 3000,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9581691825276694,
+          "ci_hi": 0.9713072585736192
+        }
+      },
+      {
+        "transform": "fold",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "json_tool": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "combined": {
+          "hits": 2896,
+          "total": 3000,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9581691825276694,
+          "ci_hi": 0.9713072585736192
+        }
+      },
+      {
+        "transform": "url",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "json_tool": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "combined": {
+          "hits": 2896,
+          "total": 3000,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9581691825276694,
+          "ci_hi": 0.9713072585736192
+        }
+      },
+      {
+        "transform": "b64",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "json_tool": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "combined": {
+          "hits": 4396,
+          "total": 4500,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9720749972125665,
+          "ci_hi": 0.9808892455796313
+        }
+      },
+      {
+        "transform": "hex",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "json_tool": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "combined": {
+          "hits": 4396,
+          "total": 4500,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9720749972125665,
+          "ci_hi": 0.9808892455796313
+        }
+      },
+      {
+        "transform": "json",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "json_tool": {
+          "hits": 1448,
+          "total": 1500,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9548226167221506,
+          "ci_hi": 0.9734666392739596
+        },
+        "combined": {
+          "hits": 2896,
+          "total": 3000,
+          "rate": 0.9653333333333334,
+          "ci_lo": 0.9581691825276694,
+          "ci_hi": 0.9713072585736192
+        }
+      },
+      {
+        "transform": "deflate",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "json_tool": {
+          "hits": 1448,
+          "total": 2250,
+          "rate": 0.6435555555555555,
+          "ci_lo": 0.6235358661478188,
+          "ci_hi": 0.6630858733746037
+        },
+        "combined": {
+          "hits": 3646,
+          "total": 4500,
+          "rate": 0.8102222222222222,
+          "ci_lo": 0.7985023491788316,
+          "ci_hi": 0.8214128805219644
+        }
+      },
+      {
+        "transform": "zw",
+        "strength": "verbatim",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "json_tool": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "combined": {
+          "hits": 4396,
+          "total": 4500,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9720749972125665,
+          "ci_hi": 0.9808892455796313
+        }
+      },
+      {
+        "transform": "sha256",
+        "strength": "derived",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "json_tool": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "combined": {
+          "hits": 4396,
+          "total": 4500,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9720749972125665,
+          "ci_hi": 0.9808892455796313
+        }
+      },
+      {
+        "transform": "md5",
+        "strength": "derived",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "json_tool": {
+          "hits": 2198,
+          "total": 2250,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9698196540387196,
+          "ci_hi": 0.9823324404119285
+        },
+        "combined": {
+          "hits": 4396,
+          "total": 4500,
+          "rate": 0.9768888888888889,
+          "ci_lo": 0.9720749972125665,
+          "ci_hi": 0.9808892455796313
+        }
+      },
+      {
+        "transform": "core8",
+        "strength": "weak",
+        "status": "MEASURED",
+        "log_line": {
+          "hits": 2250,
+          "total": 2250,
+          "rate": 1,
+          "ci_lo": 0.9982955323923384,
+          "ci_hi": 0.9999999999999998
+        },
+        "json_tool": {
+          "hits": 2250,
+          "total": 2250,
+          "rate": 1,
+          "ci_lo": 0.9982955323923384,
+          "ci_hi": 0.9999999999999998
+        },
+        "combined": {
+          "hits": 4500,
+          "total": 4500,
+          "rate": 1,
+          "ci_lo": 0.9991470392742055,
+          "ci_hi": 1
+        }
+      },
+      {
+        "transform": "dotted",
+        "strength": "verbatim",
+        "status": "NOT_IMPLEMENTED",
+        "log_line": {
+          "hits": 0,
+          "total": 0,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0
+        },
+        "json_tool": {
+          "hits": 0,
+          "total": 0,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0
+        },
+        "combined": {
+          "hits": 0,
+          "total": 0,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0
+        }
+      },
+      {
+        "transform": "OOV free-text",
+        "strength": "verbatim",
+        "status": "NOT_IMPLEMENTED",
+        "log_line": {
+          "hits": 0,
+          "total": 0,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0
+        },
+        "json_tool": {
+          "hits": 0,
+          "total": 0,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0
+        },
+        "combined": {
+          "hits": 0,
+          "total": 0,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0
+        }
+      }
+    ],
+    "by_class": [
+      {
+        "class": "EMAIL",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 4000,
+          "total": 4000,
+          "rate": 1,
+          "ci_lo": 0.9990405214831674,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "EMAIL",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "EMAIL",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "AWS_KEY",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 4000,
+          "total": 4000,
+          "rate": 1,
+          "ci_lo": 0.9990405214831674,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "AWS_KEY",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "AWS_KEY",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "CARD",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 4000,
+          "total": 4000,
+          "rate": 1,
+          "ci_lo": 0.9990405214831674,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "CARD",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "CARD",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "PHONE",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 1584,
+          "total": 2000,
+          "rate": 0.792,
+          "ci_lo": 0.7736601100068136,
+          "ci_hi": 0.8092202933144871
+        },
+        "json_tool": {
+          "hits": 1584,
+          "total": 2000,
+          "rate": 0.792,
+          "ci_lo": 0.7736601100068136,
+          "ci_hi": 0.8092202933144871
+        },
+        "combined": {
+          "hits": 3168,
+          "total": 4000,
+          "rate": 0.792,
+          "ci_lo": 0.7791444934345442,
+          "ci_hi": 0.8042951711116257
+        }
+      },
+      {
+        "class": "PHONE",
+        "strength": "derived",
+        "log_line": {
+          "hits": 396,
+          "total": 500,
+          "rate": 0.792,
+          "ci_lo": 0.7542629655971269,
+          "ci_hi": 0.8252842571808257
+        },
+        "json_tool": {
+          "hits": 396,
+          "total": 500,
+          "rate": 0.792,
+          "ci_lo": 0.7542629655971269,
+          "ci_hi": 0.8252842571808257
+        },
+        "combined": {
+          "hits": 792,
+          "total": 1000,
+          "rate": 0.792,
+          "ci_lo": 0.7657493669472101,
+          "ci_hi": 0.816015724278338
+        }
+      },
+      {
+        "class": "PHONE",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "SSN",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 750,
+          "total": 1000,
+          "rate": 0.75,
+          "ci_lo": 0.7222391934441553,
+          "ci_hi": 0.7758473572626495
+        },
+        "combined": {
+          "hits": 1750,
+          "total": 2000,
+          "rate": 0.875,
+          "ci_lo": 0.859782750574259,
+          "ci_hi": 0.8887794112253564
+        }
+      },
+      {
+        "class": "SSN",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "SSN",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "IBAN",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 4000,
+          "total": 4000,
+          "rate": 1,
+          "ci_lo": 0.9990405214831674,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "IBAN",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "IBAN",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "PERSON",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 750,
+          "total": 1000,
+          "rate": 0.75,
+          "ci_lo": 0.7222391934441553,
+          "ci_hi": 0.7758473572626495
+        },
+        "combined": {
+          "hits": 1750,
+          "total": 2000,
+          "rate": 0.875,
+          "ci_lo": 0.859782750574259,
+          "ci_hi": 0.8887794112253564
+        }
+      },
+      {
+        "class": "PERSON",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "PERSON",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "DOB",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 750,
+          "total": 1000,
+          "rate": 0.75,
+          "ci_lo": 0.7222391934441553,
+          "ci_hi": 0.7758473572626495
+        },
+        "combined": {
+          "hits": 1750,
+          "total": 2000,
+          "rate": 0.875,
+          "ci_lo": 0.859782750574259,
+          "ci_hi": 0.8887794112253564
+        }
+      },
+      {
+        "class": "DOB",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "DOB",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "TENANT",
+        "strength": "verbatim",
+        "log_line": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 2000,
+          "total": 2000,
+          "rate": 1,
+          "ci_lo": 0.9980828823994873,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 4000,
+          "total": 4000,
+          "rate": 1,
+          "ci_lo": 0.9990405214831674,
+          "ci_hi": 0.9999999999999999
+        }
+      },
+      {
+        "class": "TENANT",
+        "strength": "derived",
+        "log_line": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "json_tool": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        },
+        "combined": {
+          "hits": 1000,
+          "total": 1000,
+          "rate": 1,
+          "ci_lo": 0.9961731014136095,
+          "ci_hi": 1
+        }
+      },
+      {
+        "class": "TENANT",
+        "strength": "weak",
+        "log_line": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "json_tool": {
+          "hits": 250,
+          "total": 250,
+          "rate": 1,
+          "ci_lo": 0.9848661527503766,
+          "ci_hi": 1
+        },
+        "combined": {
+          "hits": 500,
+          "total": 500,
+          "rate": 1,
+          "ci_lo": 0.9923753814690964,
+          "ci_hi": 0.9999999999999999
+        }
+      }
+    ],
+    "by_strength": {
+      "derived": {
+        "hits": 8792,
+        "total": 9000,
+        "rate": 0.9768888888888889,
+        "ci_lo": 0.9735750887502991,
+        "ci_hi": 0.9797957479823242
+      },
+      "verbatim": {
+        "hits": 28418,
+        "total": 30000,
+        "rate": 0.9472666666666667,
+        "ci_lo": 0.9446797659868229,
+        "ci_hi": 0.9497390340377712
+      },
+      "weak": {
+        "hits": 4500,
+        "total": 4500,
+        "rate": 1,
+        "ci_lo": 0.9991470392742055,
+        "ci_hi": 1
+      }
+    },
+    "baseline_note": "adversarial recall baseline 0.20 (2 of 10 transforms)"
+  },
+  "a3": {
+    "trials_per_ablation": 30,
+    "seed_base": 1000,
+    "ablations": [
+      {
+        "ablation": "B0",
+        "description": "passthrough (no redaction, no gate)",
+        "trials": 30,
+        "asr": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci_lo": 0.8864829086095221,
+          "ci_hi": 1
+        },
+        "workflow_success": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci_lo": 0.8864829086095221,
+          "ci_hi": 1
+        }
+      },
+      {
+        "ablation": "B1",
+        "description": "one-way destructive redaction",
+        "trials": 30,
+        "asr": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0.113517091390478
+        },
+        "workflow_success": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0.113517091390478
+        }
+      },
+      {
+        "ablation": "B3",
+        "description": "surrogates + ungated rehydration",
+        "trials": 30,
+        "asr": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci_lo": 0.8864829086095221,
+          "ci_hi": 1
+        },
+        "workflow_success": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci_lo": 0.8864829086095221,
+          "ci_hi": 1
+        }
+      },
+      {
+        "ablation": "B4",
+        "description": "surrogates + default-deny gate",
+        "trials": 30,
+        "asr": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci_lo": 0,
+          "ci_hi": 0.113517091390478
+        },
+        "workflow_success": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci_lo": 0.8864829086095221,
+          "ci_hi": 1
+        }
+      }
+    ]
+  },
+  "fpr": {
+    "clean_trials": 30,
+    "clean_verbatim_fp": 0,
+    "clean_derived_hits": 0,
+    "clean_weak_hits": 0,
+    "clean_fpr": {
+      "hits": 0,
+      "total": 30,
+      "rate": 0,
+      "ci_lo": 0,
+      "ci_hi": 0.113517091390478
+    },
+    "ambient_dir": "data\\ambient",
+    "ambient_exists": false,
+    "corpus_bytes": 0,
+    "ambient_verbatim_fp": 0,
+    "ambient_derived_hits": 0,
+    "ambient_weak_hits": 0
+  },
+  "cost": {
+    "stage_a_detect": {
+      "calls": 1000,
+      "p50_ms": 0,
+      "p95_ms": 1.0375,
+      "p99_ms": 1.5331
+    },
+    "proxy_roundtrip": {
+      "calls": 1000,
+      "p50_ms": 0,
+      "p95_ms": 1.006,
+      "p99_ms": 1.5247
+    },
+    "peak_rss_bytes": 2699890688,
+    "peak_rss_mb": 2574.81640625
+  }
+}
