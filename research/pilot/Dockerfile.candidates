@@ -1,0 +1,9 @@
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
+RUN mkdir /evidence /opt/candidates && chown node:node /evidence
+RUN n=0; for package in '@playwright/mcp@0.0.87' 'figma-developer-mcp@0.13.2' 'firecrawl-mcp@3.43.1' 'exa-mcp-server@3.5.2' '@notionhq/notion-mcp-server@2.6.2' '@jpisnice/shadcn-ui-mcp-server@3.0.0' 'mcp-markdownify-server@2.0.0' '12306-mcp@0.3.10' '@zereight/mcp-gitlab@3.3.0' '@apify/actors-mcp-server@0.25.1'; do \
+      n=$((n+1)); \
+      echo "INSTALL $package"; \
+      npm install --ignore-scripts --omit=optional --fetch-timeout=20000 --fetch-retries=1 --prefix "/opt/candidates/$n" "$package" || echo "INSTALL FAILED: $package"; \
+    done
+USER node
+WORKDIR /tmp
